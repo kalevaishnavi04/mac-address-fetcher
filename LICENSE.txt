@@ -1,0 +1,44 @@
+MAC ADDRESS FETCHER - SOFTWARE LICENSE AGREEMENT
+
+Copyright (c) 2026 Micro Integrated Semiconductor Systems Pvt. Ltd.
+All rights reserved.
+
+Licensor / Company : Micro Integrated Semiconductor Systems Pvt. Ltd.
+Product            : MAC Address Fetcher (3D Bharat), version 1.0.0
+
+1. GRANT OF LICENSE
+   Micro Integrated Semiconductor Systems Pvt. Ltd. ("the Company") grants
+   you a non-exclusive, non-transferable license to install and use this
+   software on Windows computers for the purpose of reading the MAC address
+   of the connected Wi-Fi router/network and passing it to www.3dbharat.com.
+
+2. RESTRICTIONS
+   You may not sell, rent, sublicense, reverse engineer, or redistribute this
+   software without written permission from the Company.
+
+3. DATA USE
+   The application reads only the MAC address of the connected router. It
+   does not read or transmit the IP address of the computer. The MAC address
+   is stored only in a cookie on the 3dbharat.com website domain when you
+   click "Launch".
+
+4. OWNERSHIP
+   The software and all related materials remain the property of
+   Micro Integrated Semiconductor Systems Pvt. Ltd.
+
+5. NO WARRANTY
+   The software is provided "AS IS", without warranty of any kind, express or
+   implied, including merchantability and fitness for a particular purpose.
+
+6. LIMITATION OF LIABILITY
+   In no event shall the Company be liable for any damages arising from the
+   use of or inability to use this software.
+
+7. TERMINATION
+   This license ends automatically if you breach any term. On termination you
+   must uninstall and delete all copies of the software.
+
+By installing or using this software you accept these terms.
+
+Micro Integrated Semiconductor Systems Pvt. Ltd.
+Pune, Maharashtra, India

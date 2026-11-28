@@ -1,0 +1,18 @@
+Windows Registry Editor Version 5.00
+
+; MAC Address Fetcher - registry entries
+; The installer creates these automatically. Double-click this file only if you
+; need to restore them manually (administrator rights required).
+; Adjust "InstallPath" / "ConfigFile" / "LicenseFile" if installed elsewhere.
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Micro Integrated Semiconductor Systems]
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Micro Integrated Semiconductor Systems\MAC Address Fetcher]
+"Company"="Micro Integrated Semiconductor Systems Pvt. Ltd."
+"ProductName"="MAC Address Fetcher"
+"Version"="1.0.0"
+"InstallPath"="C:\\Program Files\\MAC Address Fetcher"
+"ConfigFile"="C:\\Program Files\\MAC Address Fetcher\\config.ini"
+"LicenseFile"="C:\\Program Files\\MAC Address Fetcher\\LICENSE.txt"
+"Website"="https://www.3dbharat.com"
+"CookieName"="mac_address"
