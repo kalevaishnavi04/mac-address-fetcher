@@ -75,3 +75,4 @@ config.ini, requirements.txt
 
 - *"Could not detect the router MAC address"* – connect to Wi-Fi/LAN first. Wi-Fi location services must be on for `netsh wlan` to return details on some Windows 11 builds (Settings → Privacy → Location).
 - Status shows "MAC passed in the page URL" – the cookie method failed; check that Microsoft Edge or Google Chrome is installed and run `python -m pip install websocket-client`. The URL fallback is used automatically.
+"# mac-address-fetcher" 
